@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>梦倩-团队看板</title>
+<style>html, body { margin: 0; }</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const DATA = {"teams": [{"id": "1023B", "client": "凤凰旅游", "route": "金凤凰 张家界 凤凰古城 慢漫游10天~凤凰古城连泊2晚、南岳衡山、加赠：凤凰古城旅拍", "pax": 20, "rooms": "8双+3大", "guide": "梁苏妹", "guidePhone": "18675971051", "leader": "无", "arrive": "10/23 BR707 1000/1155 高铁一等座", "depart": "11/01 BUS+ 高铁 B7188 1945/2135", "special": "VIP团（开2桌：9人/9人+1人全程蛋奶素，其中4人不吃辣）", "flag": "", "days": [{"n": 1, "date": "2026-10-23", "city": "抵广州-长沙", "hotel": "长沙英迪格酒店", "phone": "0731-82283999", "flag": ""}, {"n": 2, "date": "2026-10-24", "city": "长沙", "hotel": "长沙英迪格酒店", "phone": "0731-82283999", "flag": ""}, {"n": 3, "date": "2026-10-25", "city": "长沙-张家界", "hotel": "瑞景缦山温德姆酒店", "phone": "0744-5629999", "flag": ""}, {"n": 4, "date": "2026-10-26", "city": "张家界", "hotel": "瑞景缦山温德姆酒店", "phone": "0744-5629999", "flag": ""}, {"n": 5, "date": "2026-10-27", "city": "张家界", "hotel": "瑞景缦山温德姆酒店温德姆3晚用房确认用房9双+2大", "phone": "", "flag": ""}, {"n": 6, "date": "2026-10-28", "city": "张家界-凤凰古城", "hotel": "凤凰温德姆至尊豪庭", "phone": "0743-7666666", "flag": ""}, {"n": 7, "date": "2026-10-29", "city": "凤凰古城", "hotel": "凤凰温德姆至尊豪庭", "phone": "0743-7666666", "flag": ""}, {"n": 8, "date": "2026-10-30", "city": "凤凰-邵阳", "hotel": "邵阳温德姆至尊豪庭", "phone": "0739-8888888", "flag": ""}, {"n": 9, "date": "2026-10-31", "city": "邵阳-衡山", "hotel": "南岳传奇温德姆至尊豪廷度假酒店", "phone": "0734-5679999", "flag": ""}, {"n": 10, "date": "2026-11-01", "city": "衡山-衡阳-深圳", "hotel": "", "phone": "", "flag": ""}], "start": "2026-10-23", "end": "2026-11-01", "total": 10}, {"id": "1028A", "client": "凤凰旅游", "route": "凤凰旅游 张家界 天门山 凤凰古城 楚湘山水8天~双名楼：岳阳楼+黄鹤楼、VIP双排椅8日", "pax": 18, "rooms": "9双+1大", "guide": "张洋", "guidePhone": "15387446992", "leader": "陈思羽", "arrive": "10/28 AE217 1325/1620", "depart": "11/04 AE218 1735/2010", "special": "VIP团（开2桌：8人/8人+1人全程蛋奶素，其中2人不吃羊肉）", "flag": "", "days": [{"n": 1, "date": "2026-10-28", "city": "抵武汉", "hotel": "汉阳美爵酒店", "phone": "027-59358888", "flag": ""}, {"n": 2, "date": "2026-10-29", "city": "武汉-荆州-常德", "hotel": "常德希尔顿欢朋酒店", "phone": "0736-7256888", "flag": ""}, {"n": 3, "date": "2026-10-30", "city": "常德-凤凰", "hotel": "凤凰浩枫温德姆酒店", "phone": "0743-2866777", "flag": ""}, {"n": 4, "date": "2026-10-31", "city": "张家界", "hotel": "天门山希尔顿花园酒店", "phone": "0744-2267777", "flag": ""}, {"n": 5, "date": "2026-11-01", "city": "张家界", "hotel": "天门山希尔顿花园酒店", "phone": "0744-2267777", "flag": ""}, {"n": 6, "date": "2026-11-02", "city": "张家界-岳阳", "hotel": "岳阳浩枫温德姆酒店", "phone": "0730-8865888", "flag": ""}, {"n": 7, "date": "2026-11-03", "city": "岳阳-武汉", "hotel": "汉阳美爵酒店", "phone": "027-59358888", "flag": ""}, {"n": 8, "date": "2026-11-04", "city": "武汉 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-10-28", "end": "2026-11-04", "total": 8}, {"id": "1104A", "client": "凤凰旅游", "route": "凤凰旅游 张家界 天门山 凤凰古城 楚湘山水8天~双名楼：岳阳楼+黄鹤楼、VIP双排椅8日", "pax": 20, "rooms": "8双+3大", "guide": "覃韩", "guidePhone": "13574495479", "leader": "蔡瑞莲", "arrive": "11/04 AE217 1325/1620", "depart": "11/11 AE218 1735/2010", "special": "VIP团（开2桌：10人/9人，其中1人不吃羊、1人不吃牛/羊）", "flag": "", "days": [{"n": 1, "date": "2026-11-04", "city": "抵武汉", "hotel": "武汉汉口温德姆花园", "phone": "027-85566999", "flag": ""}, {"n": 2, "date": "2026-11-05", "city": "武汉-荆州-常德", "hotel": "常德希尔顿欢朋酒店", "phone": "0736-7256888", "flag": ""}, {"n": 3, "date": "2026-11-06", "city": "常德-凤凰", "hotel": "凤凰浩枫温德姆酒店", "phone": "0743-2866777", "flag": ""}, {"n": 4, "date": "2026-11-07", "city": "张家界", "hotel": "天门山希尔顿花园酒店", "phone": "0744-2267777", "flag": ""}, {"n": 5, "date": "2026-11-08", "city": "张家界", "hotel": "天门山希尔顿花园酒店", "phone": "0744-2267777", "flag": ""}, {"n": 6, "date": "2026-11-09", "city": "张家界-岳阳", "hotel": "岳阳浩枫温德姆酒店", "phone": "0730-8865888", "flag": ""}, {"n": 7, "date": "2026-11-10", "city": "岳阳-武汉", "hotel": "武汉汉口温德姆花园", "phone": "027-85566999", "flag": ""}, {"n": 8, "date": "2026-11-11", "city": "武汉 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-11-04", "end": "2026-11-11", "total": 8}, {"id": "1202A", "client": "大通", "route": "仙山奇境张家界+凤凰古城8日（长沙进出）", "pax": 23, "rooms": "4大床+9双标", "guide": "覃韩", "guidePhone": "13574495479", "leader": "LIM ZHENG HAO", "arrive": "12/02 TR124 18:05新加坡-22:50长沙", "depart": "12/09 TR125 00:05+1 长沙-新加坡", "special": "开两桌 11/11", "flag": "", "days": [{"n": 1, "date": "2026-12-02", "city": "抵长沙", "hotel": "长沙融程花园酒店", "phone": "0731-88778888", "flag": ""}, {"n": 2, "date": "2026-12-03", "city": "长沙-凤凰", "hotel": "凤栖文豪国际酒店", "phone": "0743-3779999", "flag": ""}, {"n": 3, "date": "2026-12-04", "city": "凤凰-张家界", "hotel": "张家界碧桂园凤凰酒店", "phone": "0744-8608888", "flag": ""}, {"n": 4, "date": "2026-12-05", "city": "张家界", "hotel": "张家界碧桂园凤凰酒店", "phone": "0744-8608888", "flag": "天门山写「含索道」，但其他计划书已注明天门山索道全线停运，疑模板未更新"}, {"n": 5, "date": "2026-12-06", "city": "张家界", "hotel": "瑞景缦山温德姆酒店", "phone": "0744-5629999", "flag": ""}, {"n": 6, "date": "2026-12-07", "city": "张家界", "hotel": "瑞景缦山温德姆酒店", "phone": "0744-5629999", "flag": ""}, {"n": 7, "date": "2026-12-08", "city": "张家界-常德-长沙", "hotel": "长沙芙蓉国温德姆至尊豪廷", "phone": "0731-88688888", "flag": ""}, {"n": 8, "date": "2026-12-09", "city": "长沙 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-12-02", "end": "2026-12-09", "total": 8}, {"id": "1205B", "client": "曾兄弟", "route": "武汉进出8日（CN8ZZ2）", "pax": 11, "rooms": "5双标+1加床", "guide": "赵志祥", "guidePhone": "18874485588", "leader": "无（司机瞿先生 18874499939）", "arrive": "12/05 TR120 22:55 抵武汉天河T3", "depart": "12/12 TR121 00:15+1 武汉天河T3", "special": "一桌11人", "flag": "", "days": [{"n": 1, "date": "2026-12-05", "city": "抵武汉", "hotel": "武汉天河机场皇冠假日酒店", "phone": "027-59321111", "flag": ""}, {"n": 2, "date": "2026-12-06", "city": "武汉-长沙（高铁）", "hotel": "长沙芙蓉国温德姆至尊豪廷", "phone": "0731-88688888", "flag": ""}, {"n": 3, "date": "2026-12-07", "city": "长沙-凤凰-吉首", "hotel": "湘西皇冠国际酒店", "phone": "0743-8529999", "flag": ""}, {"n": 4, "date": "2026-12-08", "city": "吉首-张家界", "hotel": "张家界阳光酒店", "phone": "0744-8558888", "flag": ""}, {"n": 5, "date": "2026-12-09", "city": "张家界", "hotel": "张家界阳光酒店", "phone": "0744-8558888", "flag": ""}, {"n": 6, "date": "2026-12-10", "city": "张家界", "hotel": "张家界纳百利豪生度假酒店", "phone": "0744-5999999", "flag": ""}, {"n": 7, "date": "2026-12-11", "city": "张家界-常德", "hotel": "常德天济喜来登酒店", "phone": "0736-7888888", "flag": ""}, {"n": 8, "date": "2026-12-12", "city": "常德-荆州-武汉 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-12-05", "end": "2026-12-12", "total": 8}, {"id": "1207A", "client": "可乐", "route": "台中 TXG精彩张家界8日（KYC120708JX6X）", "pax": 15, "rooms": "1大床+7双标", "guide": "张艳霞", "guidePhone": "13807448534", "leader": "陈思佳", "arrive": "12/07 JX331 17:20台中-19:10澳门", "depart": "12/14 JX332 19:30澳门-21:10台中", "special": "开两桌 7/7；3人不吃牛，2人不吃羊；珠海段导游李艳 13570605776，澳门段导游邓桥兰 00853-66681172", "flag": "", "days": [{"n": 1, "date": "2026-12-07", "city": "抵澳门-珠海-佛山", "hotel": "佛山雅致酒店", "phone": "0757-85572588", "flag": ""}, {"n": 2, "date": "2026-12-08", "city": "佛山-长沙（高铁）-常德", "hotel": "常德泽云酒店", "phone": "0736-7833333", "flag": ""}, {"n": 3, "date": "2026-12-09", "city": "常德-凤凰", "hotel": "凤栖文豪国际酒店", "phone": "0743-3779999", "flag": ""}, {"n": 4, "date": "2026-12-10", "city": "凤凰-张家界", "hotel": "张家界美居酒店", "phone": "0744-2186688", "flag": ""}, {"n": 5, "date": "2026-12-11", "city": "张家界", "hotel": "张家界美居酒店", "phone": "0744-2186688", "flag": ""}, {"n": 6, "date": "2026-12-12", "city": "张家界", "hotel": "张家界美居酒店", "phone": "0744-2186688", "flag": "天门狐仙秀已停演，改魅力湘西秀（普V）"}, {"n": 7, "date": "2026-12-13", "city": "张家界-长沙", "hotel": "长沙芙蓉国温德姆至尊豪廷", "phone": "0731-88688888", "flag": ""}, {"n": 8, "date": "2026-12-14", "city": "长沙-珠海（高铁）-澳门 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-12-07", "end": "2026-12-14", "total": 8}, {"id": "1209A", "client": "大通", "route": "仙山奇境张家界+凤凰古城8日（长沙进出）", "pax": 25, "rooms": "2大床+11双标", "guide": "覃韩", "guidePhone": "13574495479", "leader": "LIM KANG LI", "arrive": "12/09 TR124 18:10新加坡-23:05长沙", "depart": "12/16 TR125 00:05+1 长沙-新加坡", "special": "开三桌 7/8/8，另1位素食", "flag": "落款写成「确认书12026-11-30」，疑笔误", "days": [{"n": 1, "date": "2026-12-09", "city": "抵长沙", "hotel": "长沙融程花园酒店", "phone": "0731-88778888", "flag": ""}, {"n": 2, "date": "2026-12-10", "city": "长沙-凤凰", "hotel": "凤栖文豪国际酒店", "phone": "0743-3779999", "flag": ""}, {"n": 3, "date": "2026-12-11", "city": "凤凰-张家界", "hotel": "张家界碧桂园凤凰酒店", "phone": "0744-8608888", "flag": ""}, {"n": 4, "date": "2026-12-12", "city": "张家界", "hotel": "张家界碧桂园凤凰酒店", "phone": "0744-8608888", "flag": "天门山写「含索道」，但其他计划书已注明天门山索道全线停运，疑模板未更新"}, {"n": 5, "date": "2026-12-13", "city": "张家界", "hotel": "瑞景缦山温德姆酒店", "phone": "0744-5629999", "flag": ""}, {"n": 6, "date": "2026-12-14", "city": "张家界", "hotel": "瑞景缦山温德姆酒店", "phone": "0744-5629999", "flag": ""}, {"n": 7, "date": "2026-12-15", "city": "张家界-常德-长沙", "hotel": "长沙芙蓉国温德姆至尊豪廷", "phone": "0731-88688888", "flag": ""}, {"n": 8, "date": "2026-12-16", "city": "长沙 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-12-09", "end": "2026-12-16", "total": 8}, {"id": "1211A", "client": "可乐", "route": "台北 湘恋张家界8日（KYG121108MU6，包团）", "pax": 19, "rooms": "10双标", "guide": "李波", "guidePhone": "17397269234", "leader": "黄铭澍", "arrive": "12/11 MU5008 台北-上海 15:00/17:05；FM9343 上海-张家界 19:10/21:40", "depart": "12/18 FM9398 长沙-上海 07:55/09:45；MU5007 上海-台北 12:10/14:00", "special": "开两桌 9/9；全团不吃鱼；5位少油少盐不要太辣麻，1位不要太辣麻；1位不吃牛，2位不吃牛和生鱼片", "flag": "", "days": [{"n": 1, "date": "2026-12-11", "city": "抵张家界", "hotel": "天门山希尔顿花园酒店", "phone": "0744-2267777", "flag": ""}, {"n": 2, "date": "2026-12-12", "city": "张家界-芙蓉镇", "hotel": "花开丽景酒店", "phone": "0743-5726666", "flag": ""}, {"n": 3, "date": "2026-12-13", "city": "芙蓉镇-凤凰", "hotel": "凤栖文豪国际酒店", "phone": "0743-3779999", "flag": ""}, {"n": 4, "date": "2026-12-14", "city": "凤凰-张家界", "hotel": "瑞景缦山温德姆酒店", "phone": "0744-5629999", "flag": ""}, {"n": 5, "date": "2026-12-15", "city": "张家界", "hotel": "瑞景缦山温德姆酒店", "phone": "0744-5629999", "flag": ""}, {"n": 6, "date": "2026-12-16", "city": "张家界-常德", "hotel": "常德泽云酒店", "phone": "0736-7833333", "flag": ""}, {"n": 7, "date": "2026-12-17", "city": "常德-长沙", "hotel": "大王山朗豪酒店", "phone": "0731-86268888", "flag": "可乐自订10双标，以「可乐旅游」名义拿房"}, {"n": 8, "date": "2026-12-18", "city": "长沙 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-12-11", "end": "2026-12-18", "total": 8}, {"id": "1211B", "client": "大通", "route": "仙山奇境张家界+凤凰古城8日（武汉进出）", "pax": 18, "rooms": "9双标", "guide": "陶林", "guidePhone": "13974440633", "leader": "无", "arrive": "12/11 TR120 17:55新加坡-22:55武汉", "depart": "12/18 TR121 00:15+1 武汉-新加坡", "special": "开两桌 9/9", "flag": "表头团号写成「12CGJJWN 11/25TR」，其他团都是 /26", "days": [{"n": 1, "date": "2026-12-11", "city": "抵武汉", "hotel": "武汉CBD楚世家华廷酒店", "phone": "027-83551666", "flag": ""}, {"n": 2, "date": "2026-12-12", "city": "武汉-荆州-常德", "hotel": "常德泽云酒店", "phone": "0736-7833333", "flag": ""}, {"n": 3, "date": "2026-12-13", "city": "常德-凤凰", "hotel": "凤栖文豪国际酒店", "phone": "0743-3779999", "flag": ""}, {"n": 4, "date": "2026-12-14", "city": "凤凰-张家界", "hotel": "张家界碧桂园凤凰酒店", "phone": "0744-8608888", "flag": "原文城市栏写「凤凰」，但当晚住张家界碧桂园凤凰酒店"}, {"n": 5, "date": "2026-12-15", "city": "张家界", "hotel": "张家界碧桂园凤凰酒店", "phone": "0744-8608888", "flag": "天门山写「含索道」，但其他计划书已注明天门山索道全线停运，疑模板未更新"}, {"n": 6, "date": "2026-12-16", "city": "张家界", "hotel": "瑞景缦山温德姆酒店", "phone": "0744-5629999", "flag": "必加自费含十里画廊往返小火车，但行程里没有十里画廊和金鞭溪"}, {"n": 7, "date": "2026-12-17", "city": "张家界-武汉", "hotel": "武汉CBD楚世家华廷酒店", "phone": "027-83551666", "flag": ""}, {"n": 8, "date": "2026-12-18", "city": "武汉 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-12-11", "end": "2026-12-18", "total": 8}, {"id": "1211E", "client": "可乐", "route": "高雄 KHH乐游张家界8日（KYG121108MU6K）", "pax": 20, "rooms": "2大床+9双标", "guide": "覃志全", "guidePhone": "18974400011", "leader": "陈宜谦", "arrive": "12/11 MU2562 11:50高雄-14:50武汉", "depart": "12/18 MU2561 08:00武汉-10:40高雄", "special": "开两桌 10/9；2位不吃牛羊", "flag": "", "days": [{"n": 1, "date": "2026-12-11", "city": "抵武汉", "hotel": "汉阳美爵酒店", "phone": "027-59358888", "flag": ""}, {"n": 2, "date": "2026-12-12", "city": "武汉-荆州-常德", "hotel": "常德泽云酒店", "phone": "0736-7833333", "flag": ""}, {"n": 3, "date": "2026-12-13", "city": "常德-凤凰", "hotel": "凤栖文豪国际酒店", "phone": "0743-3779999", "flag": ""}, {"n": 4, "date": "2026-12-14", "city": "凤凰-张家界", "hotel": "专家村阳光庭院酒店", "phone": "0744-5515555", "flag": "原文电话写成「0744--5515555」"}, {"n": 5, "date": "2026-12-15", "city": "张家界", "hotel": "丽呈和一S酒店", "phone": "0744-2891111", "flag": "同一酒店在1212B写的电话是0744-2226666，需核实"}, {"n": 6, "date": "2026-12-16", "city": "张家界-常德", "hotel": "常德泽云酒店", "phone": "0736-7833333", "flag": ""}, {"n": 7, "date": "2026-12-17", "city": "常德-岳阳-武汉", "hotel": "武汉空港逸衡酒店", "phone": "027-50186186", "flag": ""}, {"n": 8, "date": "2026-12-18", "city": "武汉 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-12-11", "end": "2026-12-18", "total": 8}, {"id": "1212B", "client": "可乐", "route": "台北 重庆张家界8日（KDD121208CA6）", "pax": 33, "rooms": "2大床+15双标+2加床", "guide": "叶青云", "guidePhone": "15074472228", "leader": "姜宝玉", "arrive": "12/12 CA410 19:25台北-23:00重庆", "depart": "12/19 CA409 15:15重庆-18:20台北", "special": "开三桌 11/10/10，另1位蛋奶素（三菜一汤）；2位早斋，4位不吃牛；杨金榜与杨子慧安排相邻房；林采葳对香菜过敏，香菜尽量分开放", "flag": "", "days": [{"n": 1, "date": "2026-12-12", "city": "抵重庆", "hotel": "重庆雅辰悦居酒店", "phone": "023-67368888", "flag": ""}, {"n": 2, "date": "2026-12-13", "city": "重庆-武隆", "hotel": "天怡芳草地酒店", "phone": "023-81126666", "flag": ""}, {"n": 3, "date": "2026-12-14", "city": "武隆-凤凰", "hotel": "凤栖文豪国际酒店", "phone": "0743-3779999", "flag": ""}, {"n": 4, "date": "2026-12-15", "city": "凤凰-张家界", "hotel": "丽呈和一S酒店", "phone": "0744-2226666", "flag": "同一酒店在1211E写的电话是0744-2891111，需核实"}, {"n": 5, "date": "2026-12-16", "city": "张家界", "hotel": "丽呈和一S酒店", "phone": "0744-2226666", "flag": ""}, {"n": 6, "date": "2026-12-17", "city": "张家界-黔江", "hotel": "重庆武都大酒店", "phone": "023-81585555", "flag": "当晚用房写「2大床+13双标+2家庭房」，与表头「2大床+15双标+2加床」不一致"}, {"n": 7, "date": "2026-12-18", "city": "黔江-重庆", "hotel": "曦越雅高铂尔曼酒店", "phone": "023-88708888", "flag": ""}, {"n": 8, "date": "2026-12-19", "city": "重庆 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-12-12", "end": "2026-12-19", "total": 8}, {"id": "1225A", "client": "宗龙", "route": "湖北地心谷恩施大峡谷腾龙洞8日", "pax": 37, "rooms": "18双+1大", "guide": "曾婷", "guidePhone": "13554316131", "leader": "王珮珊", "arrive": "12/25 CZ3016 17:55桃园-20:25武汉", "depart": "01/01 CZ3015 14:20武汉-16:55桃园", "special": "开四桌 9/9/9/9", "flag": "团号为空；接团标志写「鼎翊旅游」，与客户宗龙旅行社不一致", "days": [{"n": 1, "date": "2026-12-25", "city": "抵武汉", "hotel": "武汉希尔顿欢朋酒店", "phone": "027-59535188", "flag": "取消晚餐，每人准备一盒泡面"}, {"n": 2, "date": "2026-12-26", "city": "武汉-仙桃-宜昌", "hotel": "宜昌雅阁璞邸酒店", "phone": "0717-6916666", "flag": ""}, {"n": 3, "date": "2026-12-27", "city": "宜昌-建始", "hotel": "建始戴斯温德姆酒店", "phone": "0718-3510999", "flag": ""}, {"n": 4, "date": "2026-12-28", "city": "建始-宣恩", "hotel": "宣恩锦江都城酒店", "phone": "0718-5801111", "flag": ""}, {"n": 5, "date": "2026-12-29", "city": "宣恩-鹤山-恩施", "hotel": "恩施华美达广场酒店", "phone": "0718-6076666", "flag": "原文写「鹤山」，屏山大峡谷在鹤峰县，疑笔误"}, {"n": 6, "date": "2026-12-30", "city": "恩施-利川", "hotel": "利川开元名都酒店", "phone": "0718-7996666", "flag": ""}, {"n": 7, "date": "2026-12-31", "city": "利川-武汉（动车）", "hotel": "武汉希尔顿欢朋酒店", "phone": "027-59535188", "flag": "动车（参考D5784）暂未出票"}, {"n": 8, "date": "2027-01-01", "city": "武汉 离境", "hotel": "", "phone": "", "flag": ""}], "start": "2026-12-25", "end": "2027-01-01", "total": 8}]};
+const VIEWS = {
+pc: { css: "\n  :host {\n    --bg: #f6f7f9; --panel: #fff; --line: #e3e6ea; --text: #1f2933; --muted: #7b8794;\n    --todo: #ece6fb; --todo-b: #a891e6; --doing: #d6f0d9; --doing-b: #6cbf78; --done: #eeeeee; --done-b: #c4c4c4;\n    --today: #1a73e8; --today-bg: #e8f0fe; --flag: #c0392b; --multi: #ffe2c4; --head: 230px; --col: 162px;\n  }\n  * { box-sizing: border-box; }\n  .root { margin: 0; font: 13px/1.45 -apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif; color: var(--text); background: var(--bg); }\n  header { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 14px 20px; background: var(--panel); border-bottom: 1px solid var(--line); }\n  .meta { color: var(--text); font-size: 18px; font-weight: 700; }\n  .stats { display: flex; gap: 8px; flex-wrap: wrap; flex: 1; }\n  .stat { padding: 3px 10px; border-radius: 12px; font-weight: 600; }\n  .stat.doing { background: var(--doing); } .stat.todo { background: var(--todo); } .stat.done { background: var(--done); color: #666; }\n  .stat.toggle { cursor: pointer; user-select: none; }\n  .stat.toggle.off { opacity: .35; text-decoration: line-through; }\n  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 10px 20px; }\n  .tabs button { border: 1px solid var(--line); background: var(--panel); padding: 6px 16px; cursor: pointer; font-size: 13px; }\n  .tabs button:first-child { border-radius: 6px 0 0 6px; } .tabs button:last-child { border-radius: 0 6px 6px 0; border-left: 0; }\n  .tabs button.on { background: var(--text); color: #fff; border-color: var(--text); }\n  .filters label { margin-right: 10px; cursor: pointer; user-select: none; }\n  .bar > .filters { border-left: 1px solid #cfd4da; padding-left: 18px; }\n  #hotelF label + label { border-left: 1px solid #cfd4da; padding-left: 18px; margin-left: 8px; }\n  .btn { border: 1px solid var(--line); background: var(--panel); border-radius: 6px; padding: 5px 12px; cursor: pointer; }\n  .wrap { margin: 0 20px 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: auto; max-height: calc(100vh - 140px); }\n  table { border-collapse: separate; border-spacing: 0; }\n  #cal th, #cal td { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); vertical-align: top; }\n  #cal thead th { position: sticky; top: 0; z-index: 2; background: #eef1f4; min-width: var(--col); width: var(--col); padding: 6px 4px; font-weight: 600; text-align: center; }\n  #cal thead th.today { background: var(--today-bg); color: var(--today); font-weight: 700; }\n  #cal th.corner, #cal td.team { position: sticky; left: 0; z-index: 1; background: var(--panel); min-width: var(--head); width: var(--head); text-align: left; }\n  #cal th.corner { z-index: 3; background: #eef1f4; }\n  td.team { padding: 7px 10px; }\n  .tid { font-size: 15px; font-weight: 700; }\n  .tid .warn { color: var(--flag); }\n  .pill { display: inline-block; padding: 0 7px; border-radius: 9px; font-size: 11px; font-weight: 600; margin-left: 6px; vertical-align: 2px; }\n  .pill.进行中 { background: var(--doing); color: #23683a; } .pill.未出发 { background: var(--todo); color: #5b3fb3; } .pill.已结束 { background: var(--done); color: #666; }\n  .sub { color: var(--muted); font-size: 12px; }\n  tr.ended td.team .tid { color: #999; }\n  td.day { padding: 3px 6px; height: 64px; }\n  td.day.todaycol { background: var(--today-bg); }\n  .cell { height: 100%; border-radius: 6px; padding: 4px 10px; border-left: 4px solid; position: relative; cursor: default; }\n  .cell.未出发 { background: var(--todo); border-color: var(--todo-b); }\n  .cell.进行中 { background: var(--doing); border-color: var(--doing-b); }\n  .cell.已结束 { background: var(--done); border-color: var(--done-b); color: #888; }\n  .cell.first { border-top-left-radius: 14px; } .cell.last { border-top-right-radius: 14px; border-bottom-right-radius: 14px; }\n  .cell .d { font-weight: 700; margin-right: 4px; }\n  .cell .city { font-weight: 600; }\n  .cell .hotel { font-size: 12px; color: #4a5560; margin-top: 2px; }\n  .cell.已结束 .hotel { color: #999; }\n  .cell.flag::after { content: \"⚠\"; position: absolute; top: 2px; right: 6px; color: var(--flag); font-size: 14px; font-weight: 700; }\n  #tip { position: fixed; z-index: 10; max-width: 360px; background: #1f2933; color: #fff; padding: 8px 10px; border-radius: 6px; font-size: 12px; line-height: 1.6; pointer-events: none; white-space: pre-line; display: none; box-shadow: 0 4px 16px rgba(0,0,0,.2); }\n  #tip .w { color: #ffb4a8; }\n  #hotels { width: 100%; }\n  #hotels th, #hotels td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }\n  #hotels thead th { position: sticky; top: 0; background: #eef1f4; z-index: 1; }\n  #hotels tr.tonight td { background: var(--today-bg); }\n  #hotels tr.tonight td:first-child { font-weight: 700; }\n  #hotels tr.past td { color: #aaa; }\n  #hotels tr.dstart td { border-top: 2px solid #c9ced4; }\n  .chip { display: inline-block; padding: 1px 8px; margin: 1px 0; border-radius: 10px; background: #eef1f4; white-space: nowrap; }\n  .tm { display: inline-block; vertical-align: top; margin-right: 8px; }\n  .tm .sub { padding-left: 8px; }\n  .chip.进行中 { background: var(--doing); } .chip.未出发 { background: var(--todo); } .chip.已结束 { background: var(--done); color: #888; }\n  .warn-t { color: var(--flag); }\n  .switch { color: var(--muted); font-size: 12px; text-decoration: none; }\n  .switch:hover { color: var(--text); }\n  .mtag { margin-left: 6px; padding: 0 6px; border-radius: 8px; background: var(--multi); color: #b45309; font-size: 12px; font-weight: 500; }\n  .hidden { display: none !important; }\n\n  .root { min-height: 100vh; }\n", html: "\n<header>\n  <div class=\"meta\" id=\"meta\"><\/div>\n  <div class=\"stats\" id=\"stats\"><\/div>\n  <a class=\"switch\" href=\"javascript:void 0\" onclick=\"switchBoard('m')\">切换到手机版<\/a>\n<\/header>\n<div class=\"bar\">\n  <div class=\"tabs\"><button data-tab=\"cal\" class=\"on\">日历<\/button><button data-tab=\"hotel\">每晚酒店<\/button><\/div>\n  <div class=\"filters\" id=\"clientF\"><\/div>\n  <div class=\"filters\" id=\"todayWrap\"><button class=\"btn\" id=\"gotoToday\">回到今天<\/button><\/div>\n  <div class=\"filters hidden\" id=\"hotelF\">\n    <label><input type=\"checkbox\" id=\"onlyMulti\"> 只看多团入住<\/label>\n    <label><input type=\"checkbox\" id=\"hidePast\" checked> 隐藏已过日期<\/label>\n  <\/div>\n<\/div>\n<div class=\"wrap\" id=\"calWrap\"><table id=\"cal\"><\/table><\/div>\n<div class=\"wrap hidden\" id=\"hotelWrap\"><table id=\"hotels\"><\/table><\/div>\n<div id=\"tip\"><\/div>\n\n", run: function (document) {
+
+
+const WEEK = "日一二三四五六";
+const today = DATA.today;
+const parse = s => new Date(s + "T00:00:00");
+const fmt = s => { const d = parse(s); return `${d.getMonth() + 1}/${d.getDate()}`; };
+const wk = s => "周" + WEEK[parse(s).getDay()];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const teams = DATA.teams;
+const STATUSES = ["进行中", "未出发", "已结束"];
+const clients = [...new Set(teams.map(t => t.client))];
+const state = { status: new Set(STATUSES), client: new Set(clients) };
+
+const allDates = (() => {
+  const s = teams.map(t => t.start).sort()[0], e = teams.map(t => t.end).sort().at(-1);
+  const out = []; for (let d = parse(s); d <= parse(e); d.setDate(d.getDate() + 1)) {
+    out.push(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`);
+  } return out;
+})();
+
+function header() {
+  document.getElementById("meta").textContent = `今天 ${fmt(today)} ${wk(today)}`;
+  const n = s => teams.filter(t => t.status === s).length;
+  const cls = { 进行中: "doing", 未出发: "todo", 已结束: "done" };
+  document.getElementById("stats").innerHTML =
+    STATUSES.map(s => `<span class="stat ${cls[s]} toggle" data-status="${s}" title="点击隐藏 / 显示${s}的团">${s} ${n(s)}</span>`).join("");
+  const box = (id, items, set) => {
+    document.getElementById(id).innerHTML = items.map(v =>
+      `<label><input type="checkbox" value="${esc(v)}" checked> ${esc(v)}</label>`).join("");
+    document.getElementById(id).addEventListener("change", e => {
+      e.target.checked ? set.add(e.target.value) : set.delete(e.target.value); render();
+    });
+  };
+  box("clientF", clients, state.client);
+  document.getElementById("stats").addEventListener("click", e => {
+    const chip = e.target.closest("[data-status]"); if (!chip) return;
+    const s = chip.dataset.status;
+    state.status.has(s) ? state.status.delete(s) : state.status.add(s);
+    chip.classList.toggle("off", !state.status.has(s));
+    render();
+  });
+}
+
+const visible = () => teams.filter(t => state.status.has(t.status) && state.client.has(t.client));
+
+function renderCal() {
+  const head = `<thead><tr><th class="corner">团号 · 状态</th>${allDates.map(d => {
+    const cls = d === today ? "today" : "";
+    return `<th class="${cls}" data-date="${d}">${fmt(d)}<br><span style="font-weight:400">${wk(d)}</span></th>`;
+  }).join("")}</tr></thead>`;
+  const rows = visible().map(t => {
+    const byDate = Object.fromEntries(t.days.map(x => [x.date, x]));
+    const prog = t.status === "进行中" ? ` D${t.todayDay}/${t.total}` : "";
+    const cells = allDates.map(d => {
+      const x = byDate[d], tc = d === today ? " todaycol" : "";
+      if (!x) return `<td class="day${tc}"></td>`;
+      const cls = [t.status, x.n === 1 ? "first" : "", x.n === t.total ? "last" : "", x.flag ? "flag" : ""].join(" ");
+      return `<td class="day${tc}"><div class="cell ${cls}" data-t="${esc(t.id)}" data-d="${d}">` +
+        `<span class="d">D${x.n}</span><span class="city">${esc(x.city)}</span>` +
+        (x.hotel ? `<div class="hotel">${esc(x.hotel)}</div>` : "") + `</div></td>`;
+    }).join("");
+    return `<tr class="${t.status === "已结束" ? "ended" : ""}"><td class="team" data-team="${esc(t.id)}">` +
+      `<div class="tid">${t.flag ? '<span class="warn">⚠ </span>' : ""}${esc(t.id)}<span class="pill ${t.status}">${t.status}${prog}</span></div>` +
+      `<div class="sub">${esc(t.client)} · ${t.pax}人 · ${esc(t.rooms)}</div>` +
+      `<div class="sub">导游 ${esc(t.guide)} ${esc(t.guidePhone)}</div></td>${cells}</tr>`;
+  }).join("");
+  document.getElementById("cal").innerHTML = head + `<tbody>${rows}</tbody>`;
+}
+
+function renderHotels() {
+  const onlyMulti = document.getElementById("onlyMulti").checked;
+  const hidePast = document.getElementById("hidePast").checked;
+  const map = new Map();
+  for (const t of visible()) for (const x of t.days) {
+    if (!x.hotel) continue;
+    const k = x.date + "|" + x.hotel;
+    if (!map.has(k)) map.set(k, { date: x.date, hotel: x.hotel, phones: new Set(), items: [] });
+    const e = map.get(k); if (x.phone) e.phones.add(x.phone); e.items.push({ t, x });
+  }
+  let list = [...map.values()].sort((a, b) => a.date.localeCompare(b.date) || a.hotel.localeCompare(b.hotel, "zh"));
+  if (hidePast) list = list.filter(e => e.date >= today);
+  if (onlyMulti) list = list.filter(e => e.items.length > 1);
+  let prev = "";
+  const rows = list.map(e => {
+    const cls = [e.date < today ? "past" : "", e.date === today ? "tonight" : "", e.date !== prev ? "dstart" : ""].join(" ");
+    const showDate = e.date !== prev; prev = e.date;
+    const flags = e.items.filter(i => i.x.flag).map(i => `${i.t.id}：${i.x.flag}`);
+    if (e.phones.size > 1) flags.unshift("同一酒店电话不一致");
+    return `<tr class="${cls}"><td>${showDate ? `${fmt(e.date)} ${wk(e.date)}${e.date === today ? " · 今晚" : ""}` : ""}</td>` +
+      `<td><b>${esc(e.hotel)}</b>${e.items.length > 1 ? '<span class="mtag">多团入住</span>' : ""}<div class="sub">${[...e.phones].map(esc).join(" / ")}</div></td>` +
+      `<td>${e.items.length}</td>` +
+      `<td>${e.items.map(i => `<span class="tm"><span class="chip ${i.t.status}">${esc(i.t.id)} D${i.x.n} · ${i.t.pax}人 · ${esc(i.t.rooms)}</span>` +
+        (i.t.guide ? `<div class="sub">导游 ${esc(i.t.guide)} ${esc(i.t.guidePhone)}</div>` : "") + `</span>`).join("")}</td>` +
+      `<td>${e.items.reduce((a, i) => a + i.t.pax, 0)}</td>` +
+      `<td class="warn-t">${flags.map(esc).join("<br>")}</td></tr>`;
+  }).join("");
+  document.getElementById("hotels").innerHTML =
+    `<thead><tr><th>日期</th><th>酒店</th><th>团数</th><th>入住团</th><th>合计人数</th><th>备注</th></tr></thead><tbody>${rows ||
+    '<tr><td colspan="6" class="sub">没有符合条件的记录</td></tr>'}</tbody>`;
+}
+
+function render() { renderCal(); renderHotels(); }
+
+function gotoToday() {
+  const wrap = document.getElementById("calWrap");
+  const th = document.querySelector(`#cal th[data-date="${today}"]`);
+  if (th) wrap.scrollLeft = th.offsetLeft - parseInt(getComputedStyle(wrap).getPropertyValue("--head")) - 150;
+}
+
+const tip = document.getElementById("tip");
+document.addEventListener("mousemove", e => {
+  const cell = e.target.closest(".cell"), team = e.target.closest("td.team");
+  let html = "";
+  if (cell) {
+    const t = teams.find(t => t.id === cell.dataset.t), x = t.days.find(x => x.date === cell.dataset.d);
+    html = `<b>${esc(t.id)} · D${x.n}/${t.total} · ${fmt(x.date)} ${wk(x.date)}</b>\n${esc(x.city)}` +
+      (x.hotel ? `\n酒店：${esc(x.hotel)} ${esc(x.phone)}` : "") +
+      (x.n === 1 ? `\n抵达：${esc(t.arrive)}` : "") + (x.n === t.total ? `\n离境：${esc(t.depart)}` : "") +
+      (x.flag ? `\n<span class="w">⚠ ${esc(x.flag)}</span>` : "");
+  } else if (team) {
+    const t = teams.find(t => t.id === team.dataset.team);
+    html = `<b>${esc(t.id)} · ${esc(t.client)}</b>\n${esc(t.route)}\n${fmt(t.start)} – ${fmt(t.end)} · ${t.total}天 · ${t.pax}人 · ${esc(t.rooms)}` +
+      `\n导游：${esc(t.guide)} ${esc(t.guidePhone)}\n领队：${esc(t.leader)}\n抵达：${esc(t.arrive)}\n离境：${esc(t.depart)}` +
+      (t.special ? `\n特殊要求：${esc(t.special)}` : "") + (t.flag ? `\n<span class="w">⚠ ${esc(t.flag)}</span>` : "");
+  }
+  if (!html) { tip.style.display = "none"; return; }
+  tip.innerHTML = html; tip.style.display = "block";
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - w - 8) + "px";
+  tip.style.top = (e.clientY + 14 + h > innerHeight ? e.clientY - h - 10 : e.clientY + 14) + "px";
+});
+
+document.querySelector(".tabs").addEventListener("click", e => {
+  const tab = e.target.dataset.tab; if (!tab) return;
+  document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+  document.getElementById("calWrap").classList.toggle("hidden", tab !== "cal");
+  document.getElementById("hotelWrap").classList.toggle("hidden", tab !== "hotel");
+  document.getElementById("todayWrap").classList.toggle("hidden", tab !== "cal");
+  document.getElementById("hotelF").classList.toggle("hidden", tab !== "hotel");
+});
+document.getElementById("hotelF").addEventListener("change", renderHotels);
+document.getElementById("gotoToday").addEventListener("click", gotoToday);
+
+header(); render(); gotoToday();
+
+} },
+m: { css: "\n  :host {\n    --bg: #f2f3f5; --panel: #fff; --line: #e5e7eb; --text: #1f2933; --muted: #808a96;\n    --todo: #ece6fb; --todo-t: #5b3fb3; --doing: #d6f0d9; --doing-t: #23683a; --done: #ececec; --done-t: #777;\n    --today: #1a73e8; --today-bg: #e8f0fe; --flag: #c0392b; --multi: #ffe2c4; --sel: #1a73e8;\n  }\n  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }\n  .root { margin: 0; font: 15px/1.5 -apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif; color: var(--text); background: var(--bg); padding-bottom: calc(64px + env(safe-area-inset-bottom)); }\n  header { position: sticky; top: 0; z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); padding: calc(10px + env(safe-area-inset-top)) 14px 8px; }\n  .title { display: flex; align-items: center; gap: 8px; }\n  .title .switch { margin-left: auto; }\n  #meta { cursor: pointer; text-decoration: underline; }\n  .meta { color: var(--muted); font-size: 12px; }\n  .row2 { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 8px; margin-top: 6px; }\n  .meta { white-space: nowrap; }\n  .stats { display: flex; gap: 5px; margin-left: auto; flex-wrap: nowrap; }\n  .stat { padding: 1px 7px; border-radius: 10px; font-size: 12px; font-weight: 600; white-space: nowrap; }\n  .s-doing { background: var(--doing); color: var(--doing-t); } .s-todo { background: var(--todo); color: var(--todo-t); }\n  .s-done { background: var(--done); color: var(--done-t); } .s-night { background: var(--today-bg); color: var(--today); }\n  .s-other { background: #e9ebef; color: var(--text); }\n  .dates { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0 2px; scrollbar-width: none; }\n  .dates::-webkit-scrollbar { display: none; }\n  .date { flex: 0 0 auto; width: 64px; text-align: center; padding: 3px 0 4px; border-radius: 8px; background: #f2f3f5; font-size: 11px; line-height: 1.35; color: var(--muted); }\n  .date b { display: block; font-size: 15px; color: var(--text); }\n  .date.today { box-shadow: inset 0 0 0 1.5px var(--today); }\n  .date.today b { color: var(--today); }\n  .date.on { background: var(--sel); color: #dbe8fd; } .date.on b { color: #fff; }\n  main { padding: 8px; }\n  .sec { font-size: 13px; color: var(--muted); margin: 14px 4px 6px; font-weight: 600; }\n  .sec:first-child { margin-top: 2px; }\n  .card { background: var(--panel); border-radius: 12px; padding: 10px; margin-bottom: 8px; border-left: 5px solid transparent; }\n  .card.hotel { border-left: 0; }\n  .card.进行中 { border-left-color: #6cbf78; } .card.未出发 { border-left-color: #a891e6; } .card.已结束 { border-left-color: #c4c4c4; }\n  .row1 { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .tid { font-size: 18px; font-weight: 700; }\n  .pill { padding: 0 8px; border-radius: 9px; font-size: 12px; font-weight: 600; }\n  .pill.进行中 { background: var(--doing); color: var(--doing-t); } .pill.未出发 { background: var(--todo); color: var(--todo-t); } .pill.已结束 { background: var(--done); color: var(--done-t); }\n  .client { color: var(--muted); font-size: 13px; margin-left: auto; }\n  .city { font-size: 17px; font-weight: 600; margin-top: 6px; }\n  .city .d { display: inline-block; min-width: 30px; padding: 0 6px; margin-right: 6px; border-radius: 6px; background: var(--text); color: #fff; font-size: 13px; text-align: center; vertical-align: 2px; }\n  .line { display: flex; gap: 6px; margin-top: 4px; font-size: 14px; }\n  .line .k { color: var(--muted); flex: 0 0 auto; }\n  a.tel { color: #1a64d6; text-decoration: none; }\n  a.switch { color: var(--muted); text-decoration: underline; }\n  .flag { margin-top: 8px; padding: 6px 8px; border-radius: 8px; background: #fdecea; color: var(--flag); font-size: 13px; }\n  .empty { text-align: center; color: var(--muted); padding: 40px 0; }\n  .tl { margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 6px; display: none; }\n  .card.open .tl { display: block; }\n  .tl-item { display: flex; gap: 10px; padding: 6px 0; border-bottom: 1px solid #f2f3f5; }\n  .tl-item:last-child { border-bottom: 0; }\n  .tl-item .dd { flex: 0 0 64px; color: var(--muted); font-size: 13px; }\n  .tl-item .dd b { color: var(--text); font-size: 14px; }\n  .tl-item.now { background: var(--today-bg); margin: 0 -14px; padding: 6px 14px; }\n  .tl-item.now .dd b { color: var(--today); }\n  .tl-item .c { font-weight: 600; }\n  .tl-item .h { font-size: 13px; color: #4a5560; }\n  .tl-item .w { font-size: 12px; color: var(--flag); }\n  .more { margin-top: 8px; font-size: 13px; color: #1a64d6; }\n  .mtag { background: var(--multi); color: #b45309; padding: 1px 6px; border-radius: 8px; }\n  .hname { font-size: 16px; font-weight: 600; }\n  .chip { display: inline-block; margin: 6px 0 0; padding: 2px 9px; border-radius: 10px; font-size: 13px; }\n  .hotel .chip { font-size: 12px; padding: 2px 7px; letter-spacing: -0.3px; }\n  .chip.进行中 { background: var(--doing); } .chip.未出发 { background: var(--todo); } .chip.已结束 { background: var(--done); color: #888; }\n  .filter { display: flex; gap: 6px; margin: 0 0 8px; }\n  .filter button { flex: 1 1 0; min-width: 0; white-space: nowrap; border: 1px solid var(--line); background: var(--panel); border-radius: 14px; padding: 4px 0; font-size: 13px; color: var(--text); }\n  .filter button.on { background: var(--sel); color: #fff; border-color: var(--sel); }\n  nav { position: fixed; bottom: 0; left: 0; right: 0; z-index: 5; display: flex; background: var(--panel); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }\n  nav button { flex: 1; border: 0; background: none; padding: 9px 0 10px; font-size: 14px; color: var(--muted); }\n  nav button.on { color: var(--sel); font-weight: 700; }\n  nav button span { display: block; font-size: 18px; line-height: 1.2; }\n  .hidden { display: none !important; }\n\n  .root { min-height: 100vh; }\n", html: "\n<header>\n  <div class=\"title\"><span id=\"night\"><\/span><span class=\"meta\" id=\"meta\"><\/span><a class=\"meta switch\" href=\"javascript:void 0\" onclick=\"switchBoard('pc')\">电脑版<\/a><\/div>\n  <div class=\"row2\"><div class=\"stats\" id=\"stats\"><\/div><\/div>\n  <div class=\"dates\" id=\"dates\"><\/div>\n<\/header>\n<main id=\"main\"><\/main>\n<nav>\n  <button data-tab=\"day\" class=\"on\"><span>📅<\/span>按天<\/button>\n  <button data-tab=\"team\"><span>🚌<\/span>按团<\/button>\n  <button data-tab=\"hotel\"><span>🏨<\/span>酒店<\/button>\n<\/nav>\n\n", run: function (document) {
+
+
+const WEEK = "日一二三四五六";
+const today = DATA.today;
+const teams = DATA.teams;
+const parse = s => new Date(s + "T00:00:00");
+const fmt = s => { const d = parse(s); return `${d.getMonth() + 1}/${d.getDate()}`; };
+const wk = s => "周" + WEEK[parse(s).getDay()];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const tel = p => p ? `<a class="tel" href="tel:${esc(p.replace(/[^\d+]/g, ""))}">${esc(p)}</a>` : "";
+const allDates = (() => {
+  const s = teams.map(t => t.start).sort()[0], e = teams.map(t => t.end).sort().at(-1);
+  const out = []; for (let d = parse(s); d <= parse(e); d.setDate(d.getDate() + 1)) {
+    out.push(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`);
+  } return out;
+})();
+const homeDate = allDates.includes(today) ? today : (allDates.find(d => d > today) || allDates.at(-1));
+const state = {
+  tab: "day",
+  date: homeDate,
+  teamFilter: "进行中",
+  open: new Set(),
+};
+
+function header() {
+  document.getElementById("meta").textContent = `切回今天 ${fmt(today)} ${wk(today)}`;
+  renderStats();
+}
+
+function renderStats() {
+  const n = s => teams.filter(t => t.status === s).length;
+  const d = state.tab === "team" ? today : state.date;
+  const night = teams.filter(t => t.days.some(x => x.date === d && x.hotel));
+  document.getElementById("stats").innerHTML =
+    `<span class="stat s-doing">进行中 ${n("进行中")}</span><span class="stat s-todo">未出发 ${n("未出发")}</span>` +
+    `<span class="stat s-done">已结束 ${n("已结束")}</span>`;
+  document.getElementById("meta").classList.toggle("hidden", state.tab === "team" || state.date === homeDate);
+  document.getElementById("night").innerHTML =
+    `<span class="stat ${d === today ? "s-night" : "s-other"}">${d === today ? "今晚" : fmt(d)}酒店 ${night.length}团·${night.reduce((a, t) => a + t.pax, 0)}人</span>`;
+}
+
+function buildDates() {
+  const box = document.getElementById("dates");
+  box.innerHTML = allDates.map(d => {
+    const cnt = teams.filter(t => t.days.some(x => x.date === d)).length;
+    const cls = ["date", d === today ? "today" : ""].join(" ");
+    return `<div class="${cls}" data-date="${d}"><b>${fmt(d)}</b><span class="w">${wk(d)}</span> · ${cnt ? cnt + "团" : "无团"}</div>`;
+  }).join("");
+  renderDates();
+  centerDate();
+}
+
+function centerDate() {
+  const box = document.getElementById("dates"), on = box.querySelector(".on");
+  if (!on) return;
+  const b = box.getBoundingClientRect(), o = on.getBoundingClientRect();
+  box.scrollLeft += o.left - b.left - (b.width - o.width) / 2;
+}
+
+function renderDates() {
+  const box = document.getElementById("dates");
+  box.classList.toggle("hidden", state.tab === "team");
+  box.querySelectorAll(".date").forEach(el => el.classList.toggle("on", el.dataset.date === state.date));
+}
+
+function dayCard(t, x) {
+  const flags = [x.flag, t.flag].filter(Boolean);
+  return `<div class="card ${t.status}">
+    <div class="row1"><span class="tid">${esc(t.id)}</span><span class="pill ${t.status}">D${x.n}/${t.total}</span>
+      <span class="client">${esc(t.client)} · ${t.pax}人</span></div>
+    <div class="city"><span class="d">D${x.n}</span>${esc(x.city)}</div>
+    ${x.hotel ? `<div class="line"><span class="k">酒店</span><span>${esc(x.hotel)} ${tel(x.phone)}</span></div>` : ""}
+    ${x.n === 1 ? `<div class="line"><span class="k">抵达</span><span>${esc(t.arrive)}</span></div>` : ""}
+    ${x.n === t.total ? `<div class="line"><span class="k">离境</span><span>${esc(t.depart)}</span></div>` : ""}
+    <div class="line"><span class="k">导游</span><span>${esc(t.guide)} ${tel(t.guidePhone)}</span></div>
+    ${flags.map(f => `<div class="flag">⚠ ${esc(f)}</div>`).join("")}
+  </div>`;
+}
+
+function renderDay() {
+  const items = teams.flatMap(t => t.days.filter(x => x.date === state.date).map(x => ({ t, x })));
+  if (!items.length) return `<div class="empty">${fmt(state.date)} 没有团</div>`;
+  const groups = [
+    ["当天抵达", items.filter(i => i.x.n === 1)],
+    ["行程中", items.filter(i => i.x.n !== 1 && i.x.n !== i.t.total)],
+    ["当天离境", items.filter(i => i.x.n !== 1 && i.x.n === i.t.total)],
+  ];
+  return `<div class="sec">${fmt(state.date)} ${wk(state.date)}${state.date === today ? "（今天）" : ""} · 共 ${items.length} 团 ${items.reduce((a, i) => a + i.t.pax, 0)} 人</div>` +
+    groups.filter(g => g[1].length).map(([name, list]) =>
+      `<div class="sec">${name}（${list.length}）</div>` + list.map(i => dayCard(i.t, i.x)).join("")).join("");
+}
+
+function renderTeam() {
+  const filters = ["进行中", "未出发", "已结束", "全部"];
+  const list = teams.filter(t => state.teamFilter === "全部" || t.status === state.teamFilter);
+  return `<div class="filter">${filters.map(f => `<button data-f="${f}" class="${f === state.teamFilter ? "on" : ""}">${f} ${
+      f === "全部" ? teams.length : teams.filter(t => t.status === f).length}</button>`).join("")}</div>` +
+    (list.length ? list.map(t => {
+      const cur = t.days.find(x => x.date === today);
+      return `<div class="card ${t.status} ${state.open.has(t.id) ? "open" : ""}" data-team="${esc(t.id)}">
+        <div class="row1"><span class="tid">${t.flag ? '<span style="color:var(--flag)">⚠ </span>' : ""}${esc(t.id)}</span>
+          <span class="pill ${t.status}">${t.status}${cur ? ` D${cur.n}/${t.total}` : ""}</span>
+          <span class="client">${esc(t.client)} · ${t.pax}人</span></div>
+        ${cur ? `<div class="city"><span class="d">今天</span>${esc(cur.city)}</div>
+          ${cur.hotel ? `<div class="line"><span class="k">今晚</span><span>${esc(cur.hotel)} ${tel(cur.phone)}</span></div>` : ""}` : ""}
+        <div class="line"><span class="k">团期</span><span>${fmt(t.start)} ${wk(t.start)} – ${fmt(t.end)} ${wk(t.end)} · ${t.total}天</span></div>
+        <div class="line"><span class="k">用房</span><span>${esc(t.rooms)}</span></div>
+        <div class="line"><span class="k">导游</span><span>${esc(t.guide)} ${tel(t.guidePhone)}</span></div>
+        <div class="line"><span class="k">领队</span><span>${esc(t.leader)}</span></div>
+        ${t.flag ? `<div class="flag">⚠ ${esc(t.flag)}</div>` : ""}
+        <div class="tl">
+          <div class="line"><span class="k">抵达</span><span>${esc(t.arrive)}</span></div>
+          <div class="line"><span class="k">离境</span><span>${esc(t.depart)}</span></div>
+          ${t.special ? `<div class="line"><span class="k">要求</span><span>${esc(t.special)}</span></div>` : ""}
+          ${t.days.map(x => `<div class="tl-item ${x.date === today ? "now" : ""}">
+            <div class="dd"><b>D${x.n}</b> ${fmt(x.date)}<br>${wk(x.date)}</div>
+            <div><div class="c">${esc(x.city)}</div>${x.hotel ? `<div class="h">${esc(x.hotel)} ${tel(x.phone)}</div>` : ""}
+            ${x.flag ? `<div class="w">⚠ ${esc(x.flag)}</div>` : ""}</div></div>`).join("")}
+        </div>
+        <div class="more">${state.open.has(t.id) ? "收起行程 ▲" : "展开每日行程 ▼"}</div>
+      </div>`;
+    }).join("") : `<div class="empty">没有${state.teamFilter}的团</div>`);
+}
+
+function renderHotel() {
+  const map = new Map();
+  for (const t of teams) for (const x of t.days) {
+    if (x.date !== state.date || !x.hotel) continue;
+    if (!map.has(x.hotel)) map.set(x.hotel, { phones: new Set(), items: [] });
+    const e = map.get(x.hotel); if (x.phone) e.phones.add(x.phone); e.items.push({ t, x });
+  }
+  const list = [...map.entries()].sort((a, b) => b[1].items.length - a[1].items.length || a[0].localeCompare(b[0], "zh"));
+  if (!list.length) return `<div class="empty">${fmt(state.date)} 晚上没有团住酒店</div>`;
+  const multi = list.filter(([, e]) => e.items.length > 1).length;
+  return `<div class="sec">${fmt(state.date)} ${wk(state.date)}${state.date === today ? "（今晚）" : ""} · ${list.length} 家酒店${multi ? ` · <span class="mtag">多团入住</span>` : ""}</div>` +
+    list.map(([h, e]) => {
+      const flags = e.items.filter(i => i.x.flag).map(i => `${i.t.id}：${i.x.flag}`);
+      if (e.phones.size > 1) flags.unshift("同一酒店电话不一致");
+      return `<div class="card hotel">
+        <div class="hname">${esc(h)}</div>
+        <div class="line"><span class="k">电话</span><span>${[...e.phones].map(tel).join(" / ")}</span></div>
+        <div class="line"><span class="k">合计</span><span>${e.items.length} 团 · ${e.items.reduce((a, i) => a + i.t.pax, 0)} 人</span></div>
+        <div>${e.items.map(i => `<span class="chip ${i.t.status}">${esc(i.t.id)} D${i.x.n} · ${i.t.pax}人 · ` +
+          (i.t.guide ? `${esc(i.t.guide)} ${tel(i.t.guidePhone)} · ` : "") + `${esc(i.t.rooms)}</span>`).join("")}</div>
+        ${flags.map(f => `<div class="flag">⚠ ${esc(f)}</div>`).join("")}
+      </div>`;
+    }).join("");
+}
+
+function render() {
+  renderDates();
+  renderStats();
+  const html = state.tab === "day" ? renderDay() : state.tab === "team" ? renderTeam() : renderHotel();
+  document.getElementById("main").innerHTML = html;
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.tab === state.tab));
+}
+
+document.getElementById("dates").addEventListener("click", e => {
+  const d = e.target.closest(".date"); if (!d) return;
+  state.date = d.dataset.date; render(); scrollTo(0, 0);
+});
+document.getElementById("meta").addEventListener("click", () => {
+  state.date = homeDate; render(); centerDate(); scrollTo(0, 0);
+});
+document.querySelector("nav").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  state.tab = b.dataset.tab; render(); scrollTo(0, 0);
+});
+document.getElementById("main").addEventListener("click", e => {
+  if (e.target.closest("a")) return;
+  const f = e.target.closest("[data-f]");
+  if (f) { state.teamFilter = f.dataset.f; render(); return; }
+  const card = e.target.closest("[data-team]");
+  if (card) { const id = card.dataset.team; state.open.has(id) ? state.open.delete(id) : state.open.add(id); render(); }
+});
+
+header(); buildDates(); render();
+
+} }
+};
+const BREAKPOINT = 768;
+const store = {
+  get() { try { return sessionStorage.getItem("boardView"); } catch (e) { return null; } },
+  set(v) { try { sessionStorage.setItem("boardView", v); } catch (e) {} },
+};
+const pad = n => String(n).padStart(2, "0");
+function localToday() { const d = new Date(); return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+function applyToday() {
+  const today = localToday();
+  DATA.today = today;
+  for (const t of DATA.teams) {
+    t.status = today < t.start ? "未出发" : today > t.end ? "已结束" : "进行中";
+    const x = t.days.find(x => x.date === today);
+    t.todayDay = x ? x.n : null;
+  }
+}
+function refreshIfDateChanged() {
+  if (localToday() === DATA.today) return;
+  applyToday();
+  current = null;
+  mount(pick());
+}
+let current = null;
+function pick() { return store.get() || (innerWidth < BREAKPOINT ? "m" : "pc"); }
+function mount(mode) {
+  if (mode === current) return;
+  current = mode;
+  const app = document.getElementById("app");
+  app.innerHTML = "";
+  const host = document.createElement("div");
+  app.appendChild(host);
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = "<style>" + VIEWS[mode].css + "</style><div class=\"root\">" + VIEWS[mode].html + "</div>";
+  scrollTo(0, 0);
+  VIEWS[mode].run(root);
+}
+window.switchBoard = mode => { store.set(mode); mount(mode); };
+addEventListener("resize", () => { if (!store.get()) mount(pick()); });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) refreshIfDateChanged(); });
+setInterval(refreshIfDateChanged, 60 * 1000);
+applyToday();
+mount(pick());
+</script>
+</body>
+</html>
